@@ -1,0 +1,79 @@
+[
+  {
+    "id": "de388ddb-22a2-4da3-9e80-e8c62f51249f",
+    "title": "My First Red Note",
+    "content": "Today I am building NoteNest.\nMy first React project.\nLearning backend development.",
+    "tags": [
+      "Personal"
+    ],
+    "colour": "#ffbab3",
+    "pinned": false,
+    "createdAt": "2026-12-10T14:58:45.775Z"
+  },
+  {
+    "id": "73cf924b-8d95-400f-930e-14dd261dda4f",
+    "title": "yellow Live Test",
+    "content": "Checking live updates.",
+    "tags": [
+      "Personal"
+    ],
+    "colour": "#fff2b3",
+    "pinned": false,
+    "createdAt": "2026-12-10T15:22:51.355Z"
+  },
+  {
+    "id": "a4abb271-4eab-4cc8-8ef6-8056a28a26ae",
+    "title": "Light purple  Markdown Test",
+    "content": "# My First Note\n\n**This is bold text.**\n\n- First point\n- Second point",
+    "tags": [
+      "Personal"
+    ],
+    "colour": "#feb3ff",
+    "pinned": false,
+    "createdAt": "2026-12-10T15:38:04.649Z"
+  },
+  {
+    "id": "ee4d7a80-2d81-4eee-ad87-bcfd91747825",
+    "title": "My Study Note Green",
+    "content": "Today I am learning the NoteNest project.",
+    "tags": [
+      "Study"
+    ],
+    "colour": "#ddffb3",
+    "pinned": false,
+    "createdAt": "2026-12-10T16:02:29.408Z"
+  },
+  {
+    "id": "f6c46597-a811-4f53-bbed-106d8d19dc70",
+    "title": "Darkblue Test Pop-up",
+    "content": "Testing my new NoteNest form",
+    "tags": [
+      "Study"
+    ],
+    "colour": "#b3b8ff",
+    "pinned": false,
+    "createdAt": "2026-12-10T16:17:21.155Z"
+  },
+  {
+    "id": "0fff3fda-fb24-4184-b01e-4316b6cf2d22",
+    "title": "Orange Markdown Test",
+    "content": "# My Heading\n- First item\n- Second item",
+    "tags": [
+      "Personal"
+    ],
+    "colour": "#ffdbb3",
+    "pinned": false,
+    "createdAt": "2026-12-10T16:46:36.960Z"
+  },
+  {
+    "id": "2a214ddf-ae57-4189-8d7c-2a0878d65ff1",
+    "title": "sky blue Note Test",
+    "content": "Today I am learning how to create colourful notes in NoteNest. I can choose different colours for my notes.",
+    "tags": [
+      "Study"
+    ],
+    "colour": "#b3fffe",
+    "pinned": false,
+    "createdAt": "2026-12-11T13:58:43.150Z"
+  }
+]
