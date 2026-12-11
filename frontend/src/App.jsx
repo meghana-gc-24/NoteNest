@@ -4,7 +4,7 @@ import { jsPDF } from 'jspdf';
 import ReactMarkdown from 'react-markdown';
 import './App.css';
 
-const API = 'http://localhost:5000';
+const API = 'https://notenest-pg34.onrender.com';
 function downloadMarkdown(notes) {
   const markdown = notes.map(note =>
     `# ${note.title}\n\n${note.content}\n`
